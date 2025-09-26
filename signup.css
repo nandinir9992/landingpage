@@ -1,0 +1,16 @@
+.fullpage{
+    background-image: linear-gradient(to right,#2C012E,#CFAE72);
+    height: 100vh;
+    display: flex;
+    align-items: top;
+    justify-content: space-evenly;
+    padding-top: 50px;
+}
+.formpage{
+    background-image: linear-gradient(to bottom,#CCAA71,white);
+    height: 650px;
+    width: 500px;
+    display: flex;
+    align-items: top;
+    justify-content: space-evenly;
+}
